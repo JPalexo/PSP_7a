@@ -1,0 +1,32 @@
+name: Program 7 - pruebas y cobertura
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar el codigo
+        uses: actions/checkout@v4
+
+      - name: Instalar Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+
+      - name: Compilar, probar y revisar cobertura (mvn verify)
+        run: mvn -B verify
+
+      - name: Correr las 4 pruebas de la Tabla 2
+        run: |
+          java -cp target/classes App 1
+          java -cp target/classes App 2
+          java -cp target/classes App 3
+          java -cp target/classes App 4
