@@ -76,8 +76,8 @@ El reporte se guarda en: `target/site/jacoco/index.html`.
 |---|---|---|---|
 | 1 | `proxy_estimado.txt` | `real_modificado.txt` | `xk.txt` (386) |
 | 2 | `proxy_estimado.txt` | `horas_reales.txt` | `xk.txt` (386) |
-| 3 | `mis_proxy.txt` | `mis_loc.txt` | `mi_xk.txt` (400) |
-| 4 | `mis_proxy.txt` | `mis_horas.txt` | `mi_xk.txt` (400) |
+| 3 | `mis_proxy.txt` | `mis_loc.txt` | `mi_xk.txt` (80) |
+| 4 | `mis_proxy.txt` | `mis_horas.txt` | `mi_xk.txt` (80) |
 
 ## Los tests 1 y 2 (Tabla 2 del 7a)
 

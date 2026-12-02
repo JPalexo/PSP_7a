@@ -175,108 +175,108 @@ public class A7Test {
         assertEquals(33.3003578, lpi(lista2(), 386), 0.001);
     }
 
-    // Test 3: mi proxy estimado -> mis LOC reales (xk = 400)
+    // Test 3: mi proxy estimado -> mis LOC reales (xk = 80)
 
     @Test
     void test3R() {
-        assertEquals(0.9716580697,
-                new EstimacionCorLineal(lista3(), 400).getRXY(), 0.000001);
+        assertEquals(0.9958406411,
+                new EstimacionCorLineal(lista3(), 80).getRXY(), 0.000001);
     }
 
     @Test
     void test3R2() {
-        assertEquals(0.9441194045,
-                new EstimacionCorLineal(lista3(), 400).getR(), 0.000001);
+        assertEquals(0.9916985825,
+                new EstimacionCorLineal(lista3(), 80).getR(), 0.000001);
     }
 
     @Test
     void test3TailArea() {
-        assertEquals(0.151929, tailArea(lista3(), 400), 0.00001);
+        assertEquals(0.058084, tailArea(lista3(), 80), 0.00001);
     }
 
     @Test
     void test3B0() {
-        assertEquals(119.6491228,
-                new EstimacionCorLineal(lista3(), 400).getB0(), 0.000001);
+        assertEquals(-16.45238095,
+                new EstimacionCorLineal(lista3(), 80).getB0(), 0.000001);
     }
 
     @Test
     void test3B1() {
-        assertEquals(0.2092105263,
-                new EstimacionCorLineal(lista3(), 400).getB1(), 0.000001);
+        assertEquals(1.307142857,
+                new EstimacionCorLineal(lista3(), 80).getB1(), 0.000001);
     }
 
     @Test
     void test3Yk() {
-        assertEquals(203.3333333,
-                new EstimacionCorLineal(lista3(), 400).getYk(), 0.000001);
+        assertEquals(88.11904762,
+                new EstimacionCorLineal(lista3(), 80).getYk(), 0.000001);
     }
 
     @Test
     void test3Range() {
-        assertEquals(28.44174, range(lista3(), 400), 0.001);
+        assertEquals(27.73896, range(lista3(), 80), 0.001);
     }
 
     @Test
     void test3UPI() {
-        assertEquals(231.77508, upi(lista3(), 400), 0.001);
+        assertEquals(115.85801, upi(lista3(), 80), 0.001);
     }
 
     @Test
     void test3LPI() {
-        assertEquals(174.89159, lpi(lista3(), 400), 0.001);
+        assertEquals(60.38009, lpi(lista3(), 80), 0.001);
     }
 
-    // Test 4: mi proxy estimado -> mis horas reales (xk = 400)
+    // Test 4: mi proxy estimado -> mis horas reales (xk = 80)
 
     @Test
     void test4R() {
-        assertEquals(-0.9862413826,
-                new EstimacionCorLineal(lista4(), 400).getRXY(), 0.000001);
+        assertEquals(-0.6933752453,
+                new EstimacionCorLineal(lista4(), 80).getRXY(), 0.000001);
     }
 
     @Test
     void test4R2() {
-        assertEquals(0.9726720648,
-                new EstimacionCorLineal(lista4(), 400).getR(), 0.000001);
+        assertEquals(0.4807692308,
+                new EstimacionCorLineal(lista4(), 80).getR(), 0.000001);
     }
 
     @Test
     void test4TailArea() {
-        assertEquals(0.105726, tailArea(lista4(), 400), 0.00001);
+        assertEquals(0.512246, tailArea(lista4(), 80), 0.00001);
     }
 
     @Test
     void test4B0() {
-        assertEquals(20.15789474,
-                new EstimacionCorLineal(lista4(), 400).getB0(), 0.000001);
+        assertEquals(15.92857143,
+                new EstimacionCorLineal(lista4(), 80).getB0(), 0.000001);
     }
 
     @Test
     void test4B1() {
-        assertEquals(-0.02039473684,
-                new EstimacionCorLineal(lista4(), 400).getB1(), 0.000001);
+        assertEquals(-0.03571428571,
+                new EstimacionCorLineal(lista4(), 80).getB1(), 0.000001);
     }
 
     @Test
     void test4Yk() {
-        assertEquals(12.0,
-                new EstimacionCorLineal(lista4(), 400).getYk(), 0.000001);
+        assertEquals(13.07142857,
+                new EstimacionCorLineal(lista4(), 80).getYk(), 0.000001);
     }
 
     @Test
     void test4Range() {
-        assertEquals(1.910266, range(lista4(), 400), 0.001);
+        assertEquals(8.608643, range(lista4(), 80), 0.001);
     }
 
     @Test
     void test4UPI() {
-        assertEquals(13.910266, upi(lista4(), 400), 0.001);
+        assertEquals(21.680072, upi(lista4(), 80), 0.001);
     }
 
     @Test
     void test4LPI() {
-        assertEquals(10.089734, lpi(lista4(), 400), 0.001);
+        assertEquals(4.462785, lpi(lista4(), 80), 0.001);
     }
 
     // partes sueltas
